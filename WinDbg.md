@@ -1,10 +1,10 @@
-**WinDbg** – многоцелевой отладчик для операционной системы Microsoft Windows, распространяемый компанией Microsoft. Он входит в состав «Debugging Tools for Windows».
+**WinDbg** is a multipurpose debugger for the Microsoft Windows computer operating system, distributed by Microsoft. Recent versions of WinDbg have been and are being distributed as part of the free Debugging Tools for Windows suite.
 ***
 
-Чтобы начать отладку QEMU используя WinDbg необходимо:
-* Запустить QEMU с опцией:   
+How to start debugging QEMU using WinDbg:
+* Run QEMU with next option:   
 `-windbg pipe:<name>`        
-QEMU запустится и приостановится в ожидании подключения WinDbg
-* Запустить WinDbg с параметрами:        
+QEMU will start and pause for waiting WinDbg connection.
+* Run WinDbg with next options:        
 `-b -k com:pipe,baud=115200,port=\\.\pipe\<name>,resets=0`
-* Ожидать подключения отладчика к ядру.   
+* Wait for debugger connect to kernel.  
